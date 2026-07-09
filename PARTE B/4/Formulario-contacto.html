@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto 4 - Formulario de Contacto</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <main class="form-container">
+        <div class="form-card">
+            <h2> Formulario de Contacto</h2>
+            <p class="form-subtitle">Complete los campos solicitados.</p>
+            
+            <form id="contactForm" novalidate>
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre aquí">
+                    <span class="error-message" id="error-nombre">⚠️ El campo nombre es obligatorio.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                    <span class="error-message" id="error-email">⚠️ Ingresa una dirección de correo electrónico válida.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="comentarios">Comentarios o Mensaje:</label>
+                    <textarea id="comentarios" name="comentarios" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+                    <span class="error-message" id="error-comentarios">⚠️ El área de comentarios no puede quedar vacía.</span>
+                </div>
+
+                <div class="success-message" id="success-alert">
+                    ¡Formulario validado y enviado con éxito!
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Formulario</button>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            // Evitamos el envío automático por defecto para procesar la validación
+            event.preventDefault();
+
+            // Bandera de control de estado
+            let formularioValido = true;
+
+            // Elementos del DOM
+            const nombre = document.getElementById('nombre');
+            const email = document.getElementById('email');
+            const comentarios = document.getElementById('comentarios');
+            const successAlert = document.getElementById('success-alert');
+
+            // Elementos de Error
+            const errorNombre = document.getElementById('error-nombre');
+            const errorEmail = document.getElementById('error-email');
+            const errorComentarios = document.getElementById('error-comentarios');
+
+            // Reiniciar estados visuales previos
+            errorNombre.style.display = 'none';
+            errorEmail.style.display = 'none';
+            errorComentarios.style.display = 'none';
+            successAlert.style.display = 'none';
+
+            // 1. Validación del campo Nombre
+            if (nombre.value.trim() === '') {
+                errorNombre.style.display = 'block';
+                formularioValido = false;
+            }
+
+            // 2. Validación del campo Email con Expresión Regular estándar
+            const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!regexEmail.test(email.value.trim())) {
+                errorEmail.style.display = 'block';
+                formularioValido = false;
+            }
+
+            // 3. Validación del área de Comentarios
+            if (comentarios.value.trim() === '') {
+                errorComentarios.style.display = 'block';
+                formularioValido = false;
+            }
+
+            // Si todas las comprobaciones son correctas
+            if (formularioValido) {
+                successAlert.style.display = 'block';
+                this.reset(); // Resetea los campos de texto del formulario
+            }
+        });
+    </script>
+</body>
+</html>

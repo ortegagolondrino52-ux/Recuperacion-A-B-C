@@ -1,0 +1,346 @@
+/* =========================
+   COLOR
+   ======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.5;
+}
+
+:root {
+    --blue-accent: #00a8e8;
+    --dark-bg: #2d3238;
+    --light-gray: #f5f7f8;
+    --text-muted: #666666;
+}
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* =======================
+   NAVEGACIÓN
+   =======================*/
+.main-nav {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e1e4e6; /* Línea gris de fondo horizontal */
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch; /* Fuerza a que todos los cuadros tengan la misma altura */
+    padding: 0 1.5rem;    /* Quitamos padding vertical para que los cuadros toquen los bordes */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #2d3238;
+    font-weight: bold;
+    font-size: 0.85rem;
+    padding: 1rem 1.5rem; /* Controla el ancho y alto interno del cuadro */
+    display: inline-block;
+    border-right: 1px solid #e1e4e6; /* Crea las líneas divisorias verticales entre palabras */
+    letter-spacing: 0.5px;
+}
+
+/* El primer enlace (o el activo) no necesita borde izquierdo si empieza desde el borde */
+.nav-container .nav-link:first-child {
+    border-left: 1px solid #e1e4e6; /* Cierra el primer cuadro a la izquierda */
+}
+
+/* Estilo para el cuadro activo (HOME en color oscuro) */
+.nav-link.active {
+    background-color: #202429; /* El color oscuro idéntico al de tu imagen */
+    color: #ffffff;            /* Texto blanco */
+    border-left: 1px solid #202429;  /* Oculta los bordes grises pintándolos oscuros */
+    border-right: 1px solid #202429;
+}
+
+/* ======================
+   ESTILOS 
+   ===================*/
+/* Regla para simular fondos usando etiquetas IMG sin deformar */
+.html-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* ===============
+   SECCIÓN A
+   ============== */
+.section-hero {
+    width: 100%;
+    height: 450px;
+    position: relative; /* Permite que la imagen absoluta se contenga aquí */
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    overflow: hidden;
+}
+
+.hero-overlay-box {
+    position: relative;
+    z-index: 2; /* Pone el texto por encima de la imagen */
+    background-color: rgba(45, 50, 56, 0.9);
+    color: #ffffff;
+    padding: 2.5rem;
+    max-width: 450px;
+    border-radius: 2px;
+}
+
+.hero-overlay-box h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.hero-overlay-box p {
+    font-size: 0.9rem;
+    color: #cccccc;
+    margin-bottom: 1.5rem;
+}
+
+.arrow-btn {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 2rem;
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+/* =================
+   SECCIÓN B
+   ==================== */
+.section-b-grid {
+    display: flex;
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.card-b {
+    flex: 1;
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    border: 1px solid #e1e4e6;
+}
+
+.flex-column-card {
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.img-container-b {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.html-inline-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-b-overlay {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(45, 50, 56, 0.85);
+    color: #ffffff;
+    padding: 1.5rem;
+    width: 90%;
+}
+
+.card-b-white-bar {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 1.5rem;
+    width: 100%;
+    border-top: 1px solid #e1e4e6;
+    position: relative;
+}
+
+.card-b h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.card-b p { font-size: 0.85rem; }
+.arrow-small, .arrow-blue { position: absolute; bottom: 1.5rem; right: 1.5rem; font-weight: bold; }
+.arrow-blue { color: var(--blue-accent); }
+
+/* ===================
+   SECCIÓN C
+   ==================== */
+.section-c-grid {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.card-c {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e1e4e6;
+}
+
+.card-c-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Mantiene la proporción de tus capturas */
+    display: block;
+}
+
+.card-c-bar {
+    padding: 1.5rem;
+    color: #ffffff;
+    position: relative;
+    min-height: 130px;
+}
+
+.bar-gray { background-color: #bdc3c7; color: #333; }
+.bar-blue { background-color: var(--blue-accent); }
+.bar-dark { background-color: var(--dark-bg); }
+
+.card-c-bar h4 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+.card-c-bar p { font-size: 0.8rem; }
+.arrow-c { position: absolute; bottom: 1rem; right: 1.5rem; font-weight: bold; }
+
+/* ==========================================
+   SECCIÓN D
+   ========================================= */
+.section-welcome {
+    background-color: var(--light-gray);
+    padding: 3rem;
+    margin-bottom: 4rem;
+}
+
+.section-welcome h2 {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+.text-blue { color: var(--blue-accent); font-weight: bold; }
+
+.welcome-columns { display: flex; gap: 2rem; }
+.welcome-columns .col { flex: 1; font-size: 0.88rem; color: var(--text-muted); text-align: justify; }
+
+/* ==========================================================================
+   SECCIÓN E: SERVICIOS Y ACORDEÓN
+   ========================================================================== */
+.section-services {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.services-left { flex: 1; }
+.services-left h2 { font-size: 1.8rem; margin-bottom: 2rem; }
+.services-menu { display: flex; flex-direction: column; }
+
+.menu-item {
+    background-color: var(--light-gray);
+    padding: 1rem 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    border-left: 4px solid transparent;
+}
+
+.menu-item.active, .menu-item:hover {
+    background-color: var(--blue-accent);
+    color: #ffffff;
+    border-left: 4px solid #0077a8;
+}
+
+.services-right {
+    flex: 1;
+    display: flex;
+}
+
+.services-html-img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   SECCIÓN F: FOOTER TOTALMENTE OSCURO
+   ========================================================================== */
+.main-footer {
+    background-color: var(--dark-bg);
+    color: #a0a6ad;
+    padding: 2.5rem 0;
+    font-size: 0.8rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left p { margin-bottom: 0.4rem; }
+.footer-right { display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; }
+.social-icons { display: flex; gap: 0.8rem; }
+
+.social-icons span {
+    background-color: #454b52;
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.btn-chat {
+    background-color: #007cc0;
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES (Responsividad)
+   ========================================================================== */
+@media (max-width: 900px) {
+    .section-b-grid, .section-c-grid { flex-direction: column; }
+    .card-b, .card-c { width: 100%; }
+}
+
+@media (max-width: 768px) {
+    .welcome-columns, .section-services, .footer-container { flex-direction: column; gap: 1.5rem; }
+    .footer-right { align-items: flex-start; }
+    .section-hero { padding: 2rem; height: auto; min-height: 350px; }
+    .hero-overlay-box { max-width: 100%; }
+}

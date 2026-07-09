@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+    --color-verde: #4CAF50;
+}
+
+body {
+    background-color: var(--color-verde);
+}

@@ -1,0 +1,130 @@
+/* ==========================================================================
+   Estilos Aislados - Modo Oscuro Minimalista (Punto 8)
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0f172a; /* Fondo oscuro (pizarra profunda) */
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.animation-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.menu-card {
+    background-color: #1e293b; /* Tarjeta gris oscuro */
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.menu-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 0.5rem;
+}
+
+.menu-header p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* ==========================================================================
+   Estructura del Menú y Botones Interactivos
+   ========================================================================== */
+
+.action-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; /* Espaciado entre botones */
+}
+
+/* Estilo base del botón antes de la animación */
+.btn-action {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #94a3b8;
+    background-color: #0f172a; /* Fondo inicial idéntico al body */
+    border: 2px solid #334155;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+    /* CRÍTICO: Define qué propiedades se animan y su duración suave */
+    transition: background-color 0.5s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease, 
+                transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.3s ease;
+}
+
+.icon {
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+}
+
+/* ====================
+   ANIMACIONES CSS
+   ===================== */
+
+/* 1. Comportamiento general al pasar el cursor sobre cualquier botón */
+
+.btn-action:hover .icon {
+    transform: scale(1.2); /* Agranda icono */
+}
+
+
+/* 2. Variaciones de color  */
+
+/* Agregar  */
+.btn-agregar:hover {
+    background-color: #047857;
+    border-color: #34d399;
+   
+}
+
+/* Consultar */
+.btn-consultar:hover {
+    background-color: #047857;
+    border-color: #34d399;
+    
+}
+
+/* Listar*/
+.btn-listar:hover {
+    background-color: #047857;
+    border-color: #34d399;
+    
+}
+
+/* Actualizar -> Transición a Ámbar/Naranja */
+.btn-actualizar:hover {
+    background-color: #047857;
+    border-color: #34d399;
+   
+}

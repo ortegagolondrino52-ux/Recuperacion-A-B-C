@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Estilos Aislados para Formulario - Tonos Verdes Suaves
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: lab(45.55% -35.82 21.69); /* Fondo sutil verde menta */
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+.form-card {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0; /* Contorno verde claro */
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #14532d; /* Verde oscuro bosque */
+    font-size: 1.7rem;
+    margin-bottom: 0.4rem;
+    border-bottom: 2px solid #dcfce7;
+    padding-bottom: 0.5rem;
+}
+
+.form-subtitle {
+    color: #16a34a; /* Verde oliva informativo */
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/* Cajas de agrupación */
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-weight: 600;
+    color: #166534; /* Tono intermedio oscuro */
+    font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #334155;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Foco interactivo del teclado/mouse */
+input:focus,
+textarea:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+textarea {
+    resize: vertical; /* Permite estirar solo hacia abajo */
+}
+
+/* Botón de Envío */
+.btn-submit {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #16a34a; /* Color de acción verde */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 0.5rem;
+}
+
+.btn-submit:hover {
+    background-color: #15803d; /* Oscurece al pasar el cursor */
+}
+
+.btn-submit:active {
+    transform: scale(0.99);
+}
+
+/* Alertas dinámicas controladas por JS */
+.error-message {
+    color: #dc2626; /* Alerta roja de error */
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: none; /* Mantenido oculto por defecto */
+}
+
+.success-message {
+    background-color: #dcfce7; /* Bloque verde de éxito */
+    border: 1px solid #86efac;
+    color: #14532d;
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    display: none; /* Mantenido oculto por defecto */
+}

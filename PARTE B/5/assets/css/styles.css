@@ -1,0 +1,170 @@
+/* ===================================
+   Estilos Página de Producto 
+   ====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #276c3c; /* Fondo verde menta sutil */
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+.product-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0; /* Contorno verde claro */
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column; /* Diseño vertical para móviles*/
+}
+
+/* =======================
+   Sección de la Imagen
+   ======================= */
+
+.product-image-section {
+    background-color: #f8fafc;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.product-image-section img {
+    max-width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+
+/* ====================
+   Sección de Información
+   ===================== */
+
+.product-info-section {
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.category {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #16a34a;
+    font-weight: 700;
+}
+
+.product-header h1 {
+    color: #14532d; /* Verde bosque oscuro */
+    font-size: 1.8rem;
+    margin: 0.3rem 0;
+    line-height: 1.2;
+}
+
+.sku {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+}
+
+/* Precios */
+.product-price-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f0fdf4;
+    padding-bottom: 1rem;
+}
+
+.current-price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #77ff00; /* Verde oscuro financiero */
+}
+
+
+
+/* Detalles y Características */
+.product-description h3 {
+    font-size: 1rem;
+    color: #14532d;
+    margin-bottom: 0.5rem;
+}
+
+.product-description p {
+    font-size: 0.95rem;
+    color: #000269;
+    margin-bottom: 1.5rem;
+}
+
+.product-features {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.product-features li {
+    font-size: 0.9rem;
+    color: #334155;
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+}
+
+/* Botón de Compra */
+.btn-buy {
+    width: 100%;
+    padding: 1rem;
+    background-color: #16a34a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px -1px rgba(22, 163, 74, 0.2);
+}
+
+
+
+/* ===================================
+   Media Query (Escritorio)
+   ==================================== */
+
+@media (min-width: 768px) {
+    .product-card {
+        flex-direction: row; /* Divide la tarjeta en dos columnas  */
+    }
+
+    .product-image-section {
+        flex: 1; /* Toma el 50% del espacio */
+        padding: 3rem;
+    }
+
+    .product-info-section {
+        flex: 1; /* Toma el 50% restante del espacio */
+        border-left: 1px solid #f0fdf4;
+    }
+}

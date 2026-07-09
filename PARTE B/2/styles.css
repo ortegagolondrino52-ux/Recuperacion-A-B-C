@@ -1,0 +1,138 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #118534; /* Fondo verde muy suave */
+    color: #1f2937;
+    line-height: 1.6;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Tarjetas contenedoras aisladas */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0; /* Borde verde claro */
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #14532d; 
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+    border-bottom: 2px solid #dcfce7;
+    padding-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #16a34a; 
+    font-size: 0.95rem;
+    margin-bottom: 1.75rem;
+}
+
+/* =====================
+   Sección de Listas 
+   ===================== */
+
+.lists-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.list-box {
+    flex: 1;
+    background-color: #f8fafc;
+    border-left: 4px solid #22c55e;
+    padding: 1.25rem;
+    border-radius: 4px;
+}
+
+.list-box h3 {
+    font-size: 1.1rem;
+    color: #166534;
+    margin-bottom: 0.75rem;
+}
+
+ul, ol {
+    padding-left: 1.25rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    color: #374151;
+}
+
+/* ==============================
+   Galería de Imágenes Responsive
+   =============================== */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 columna por defecto en móviles */
+    gap: 1.25rem;
+}
+
+.gallery-item {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.item-caption {
+    padding: 0.75rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #111827;
+    background-color: #ffffff;
+    border-top: 1px solid #f3f4f6;
+}
+
+/* ==========
+   Media Queries
+   ===========
+
+/(Tablets y Escritorio) */
+@media (min-width: 640px) {
+    .lists-container {
+        flex-direction: row; 
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+/*(Escritorio completo) */
+@media (min-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+}
