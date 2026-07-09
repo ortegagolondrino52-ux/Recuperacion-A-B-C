@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice de Entregas de Recuperación</title>
+    <style>
+        /* ==========================================================================
+           ESTILOS GENERALES
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #0a012f;
+            color: #2d3238;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* ==========================================================================
+           ENCABEZADO
+           ========================================================================== */
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            background: #2d3238;
+            color: #ffffff;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            color: #00a8e8;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        /* =====================================
+           ENLACES
+           ==================================== */
+        .grid-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card-link {
+            background: #555555;
+            border: 1px solid #e7e4e4;
+            border-radius: 6px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        /* Efecto al pasar el mouse por encima */
+        .card-link:hover {
+            transform: translateY(-3px);
+            border-color: #00a8e8;
+            box-shadow: 0 5px 15px rgba(0, 168, 232, 0.15);
+        }
+
+      
+        .card-link:hover .icon {
+            background-color: #00a8e8;
+            color: #ffffff;
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .text-container .title {
+            font-size: 1.05rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .text-container .subtitle {
+            font-size: 0.8rem;
+            color: #00a8e8;
+            font-weight: normal;
+        }
+
+        /* ==========================================================================
+           PIE DE PÁGINA
+           ========================================================================== */
+        footer {
+            text-align: center;
+            color: #7a828a;
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            border-top: 1px solid #e1e4e6;
+            padding-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Mis Ejercicios de Recuperación</h1>
+            <p>Panel de Navegación del Proyecto</p>
+        </header>
+
+        <main class="grid-links">
+
+            <a href="/PARTE B/1/src/pages/index.html" class="card-link">
+               
+                <div class="text-container">
+                    <span class="title">Ejercicio 1B</span>
+                    <span class="subtitle">Parte B - Tailwind CSS</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/2/lista-tareas.html" class="card-link">
+               
+                <div class="text-container">
+                    <span class="title">Ejercicio 2B</span>
+                    <span class="subtitle">Parte B - Lista de Tareas</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/3/galeria-responsive.html" class="card-link">
+              
+                <div class="text-container">
+                    <span class="title">Ejercicio 3B</span>
+                    <span class="subtitle">Parte B - Galería Responsiva</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/4/Formulario-contacto.html" class="card-link">
+                
+                <div class="text-container">
+                    <span class="title">Ejercicio 4B</span>
+                    <span class="subtitle">Parte B - Formulario de Contacto</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/5/Pagina-producto.html" class="card-link">
+                
+                <div class="text-container">
+                    <span class="title">Ejercicio 5B</span>
+                    <span class="subtitle">Parte B - Página de Producto</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/6/sistema-navegacion.html" class="card-link">
+              
+                <div class="text-container">
+                    <span class="title">Ejercicio 6B</span>
+                    <span class="subtitle">Parte B - Sistema de Navegación</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/7/landing-page.html" class="card-link">
+               
+                <div class="text-container">
+                    <span class="title">Ejercicio 7B</span>
+                    <span class="subtitle">Parte B - Landing Page</span>
+                </div>
+            </a>
+
+            <a href="/PARTE B/8/Animacion-css.html" class="card-link">
+                
+                <div class="text-container">
+                    <span class="title">Ejercicio 8B</span>
+                    <span class="subtitle">Parte B - Animación con CSS</span>
+                </div>
+            </a>
+
+            <a href="PARTE C/Pagina-web-ejemplo.html" class="card-link">
+                
+                <div class="text-container">
+                    <span class="title">Ejercicio 9C</span>
+                    <span class="subtitle">Parte C - Copia de Página Web de Ejemplo</span>
+                </div>
+            </a>
+
+        </main>
+
+        <footer>
+            <p>Desarrollado,testeado y verificado por José David</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
